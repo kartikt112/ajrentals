@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #0F3D24; /* Deep Forest Green */
-  --color-primary-light: #165c36;
-  --color-primary-dark: #0a2918;
-  --color-accent: #22C55E; /* Vibrant Leaf Green */
-  --color-accent-hover: #16a34a;
-  --color-background: #F8F9FA; /* Off-White/Cream */
+  --color-primary: #DC2626;
+  --color-primary-light: #EF4444;
+  --color-primary-dark: #991B1B;
+  --color-accent: #B91C1C;
+  --color-accent-hover: #7F1D1D;
+  --color-background: #FAFAFA;
   --color-surface: #FFFFFF;
-  --color-text: #1E293B; /* Slate Charcoal */
-  --color-text-muted: #64748B;
-  
+  --color-text: #0F0F0F;
+  --color-text-muted: #525252;
+
   --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-heading: 'Outfit', system-ui, sans-serif;
   --font-serif: 'Playfair Display', serif;
@@ -28,7 +28,7 @@
   body {
     @apply bg-background text-text font-sans antialiased;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
     @apply font-heading font-bold;
   }
@@ -38,7 +38,7 @@
   .noise-overlay {
     position: relative;
   }
-  
+
   .noise-overlay::before {
     content: '';
     position: absolute;
@@ -52,8 +52,13 @@
   .btn-magnetic {
     transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   }
-  
+
   .btn-magnetic:hover {
     transform: scale(1.03);
+  }
+
+  /* Premium metallic shimmer for dark sections */
+  .shimmer-border {
+    border-image: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05), rgba(255,255,255,0.1)) 1;
   }
 }

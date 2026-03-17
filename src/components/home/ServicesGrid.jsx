@@ -7,39 +7,39 @@ import SectionLabel from '../shared/SectionLabel';
 const servicesList = [
     {
         icon: Home,
-        title: "Residential Junk Removal",
-        desc: "From old furniture and appliances to yard waste, we clear out your home quickly and carefully, protecting your property throughout the process.",
-        slug: "residential"
+        title: "Dumpster Rentals",
+        desc: "We offer 10, 15, 20, 30, and 40 Yard roll-off dumpsters perfect for home cleanouts, roofing, or major renovations.",
+        slug: "dumpster-rentals"
     },
     {
         icon: Building2,
-        title: "Commercial Cleanouts",
-        desc: "Fast, efficient clear-outs for offices, retail spaces, and warehouses. We work around your schedule to minimize business disruption.",
-        slug: "commercial"
+        title: "Commercial Dumpsters",
+        desc: "Reliable dumpster services for commercial construction companies and large scale cleanups. Delivered on time.",
+        slug: "commercial-dumpsters"
     },
     {
-        icon: Trash2,
-        title: "Whole Property / Estate",
-        desc: "Compassionate and thorough estate cleanouts. We handle the heavy lifting and sorting so you can focus on what matters.",
-        slug: "estate"
-    },
-    {
-        icon: Leaf,
-        title: "E-Waste & Recycling",
-        desc: "Responsible disposal of electronics, metals, and recyclables. We prioritize keeping items out of local landfills whenever possible.",
-        slug: "ewaste"
-    },
-    {
-        icon: Clock,
-        title: "Emergency Response",
-        desc: "Need it gone yesterday? Real estate closing deadline? We offer rapid response cleanouts for urgent, time-sensitive situations.",
-        slug: "emergency"
+        icon: ArrowRight,
+        title: "Utility Trailer Rentals",
+        desc: "Clean, reliable utility trailers for homeowners and contractors. Ideal for hauling materials or moving supplies.",
+        slug: "utility-trailers"
     },
     {
         icon: Hammer,
-        title: "Post-Construction",
-        desc: "Thorough debris removal and cleanup after remodeling or new construction. We leave the site spotless and ready for the next phase.",
-        slug: "post-construction"
+        title: "Equipment Trailer Rentals",
+        desc: "Heavy-duty flatbed and equipment trailers designed to safely transport machinery to and from your job site.",
+        slug: "equipment-trailers"
+    },
+    {
+        icon: Clock,
+        title: "Heavy Equipment Rentals",
+        desc: "Rent excavators, loaders, forklifts, and more. Top-quality machinery to help you tackle demanding projects.",
+        slug: "heavy-equipment"
+    },
+    {
+        icon: Hammer,
+        title: "Tool Rentals",
+        desc: "From DIY home maintenance to professional construction tools, we have the specialized equipment you need.",
+        slug: "tool-rentals"
     }
 ];
 
@@ -73,13 +73,13 @@ const ServicesGrid = () => {
 
                 {/* Header */}
                 <div className="text-center max-w-3xl mx-auto mb-16">
-                    <SectionLabel text="OUR SERVICES" />
-                    <h2 className="text-4xl md:text-5xl font-heading font-extrabold text-[#1E293B] mt-2 mb-6">
-                        Everything Must Go. <br />
-                        <span className="text-[#0F3D24]">Done Right.</span>
+                    <SectionLabel text="OUR EQUIPMENT" />
+                    <h2 className="text-4xl md:text-5xl font-heading font-extrabold text-[#0F0F0F] mt-2 mb-6">
+                        Everything You Need. <br />
+                        <span className="text-[#DC2626]">Ready to Work.</span>
                     </h2>
                     <p className="text-slate-600 font-sans text-lg">
-                        From single-item pickups to massive commercial clear-outs, our uniformed teams handle all the heavy lifting, loading, and eco-friendly disposal.
+                        From DIY projects to massive commercial construction, we provide the trailers, dumpsters, machinery, and tools to get the job done right.
                     </p>
                 </div>
 
@@ -93,13 +93,13 @@ const ServicesGrid = () => {
                                 className="service-card group bg-white rounded-2xl p-8 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-slate-100 transition-all duration-300 flex flex-col h-full transform hover:-translate-y-1 relative overflow-hidden"
                             >
                                 {/* Top Border Accent */}
-                                <div className="absolute top-0 left-0 right-0 h-1 bg-transparent group-hover:bg-[#22C55E] transition-colors"></div>
+                                <div className="absolute top-0 left-0 right-0 h-1 bg-transparent group-hover:bg-[#DC2626] transition-colors"></div>
 
-                                <div className="w-14 h-14 rounded-full bg-[#22C55E]/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#22C55E] transition-all duration-300">
-                                    <Icon size={24} className="text-[#0F3D24] group-hover:text-white transition-colors" />
+                                <div className="w-14 h-14 rounded-full bg-[#DC2626]/10 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#DC2626] transition-all duration-300">
+                                    <Icon size={24} className="text-[#DC2626] group-hover:text-[#0F0F0F] transition-colors" />
                                 </div>
 
-                                <h3 className="text-xl font-heading font-bold text-[#1E293B] mb-3 group-hover:text-[#0F3D24] transition-colors">
+                                <h3 className="text-xl font-heading font-bold text-[#0F0F0F] mb-3 group-hover:text-[#DC2626] transition-colors">
                                     {service.title}
                                 </h3>
 
@@ -109,9 +109,9 @@ const ServicesGrid = () => {
 
                                 <Link
                                     to={`/services/${service.slug}`}
-                                    className="inline-flex items-center text-[#22C55E] font-bold text-sm tracking-wide group/link uppercase mt-auto w-fit"
+                                    className="inline-flex items-center text-[#DC2626] font-bold text-sm tracking-wide group/link uppercase mt-auto w-fit"
                                 >
-                                    <span className="border-b-2 border-transparent group-hover/link:border-[#22C55E] pb-0.5 transition-all">Learn More</span>
+                                    <span className="border-b-2 border-transparent group-hover/link:border-[#DC2626] pb-0.5 transition-all">Learn More</span>
                                     <ArrowRight size={16} className="ml-2 group-hover/link:translate-x-1 transition-transform" />
                                 </Link>
                             </div>
@@ -123,9 +123,9 @@ const ServicesGrid = () => {
                 <div className="mt-16 text-center">
                     <Link
                         to="/services"
-                        className="inline-flex items-center justify-center bg-white border-2 border-slate-200 text-[#1E293B] px-8 py-4 rounded-full font-bold tracking-wide hover:border-[#0F3D24] hover:bg-[#0F3D24] hover:text-white transition-all btn-magnetic shadow-sm"
+                        className="inline-flex items-center justify-center bg-white border-2 border-slate-200 text-[#0F0F0F] px-8 py-4 rounded-full font-bold tracking-wide hover:border-[#DC2626] hover:bg-[#DC2626] hover:text-white transition-all btn-magnetic shadow-sm"
                     >
-                        View All Services
+                        View All Equipment
                     </Link>
                 </div>
 

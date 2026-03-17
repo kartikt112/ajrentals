@@ -9,20 +9,20 @@ gsap.registerPlugin(ScrollTrigger);
 const processSteps = [
     {
         id: 1,
-        title: "100% Free On-Site Estimate",
-        description: "We arrive on time, evaluate the volume and type of items to be removed, and provide a transparent, no-obligation quote right then and there. No hidden fees.",
+        title: "Tell Us What You Need",
+        description: "Call us or fill out our quick reservation form. Let us know what equipment, trailer, or dumpster you need, your project timeline, and delivery location. We'll provide a clear, no-obligation quote.",
         icon: Search
     },
     {
         id: 2,
-        title: "Eco-Conscious Removal",
-        description: "Our uniformed team handles all the heavy lifting. We carefully remove the items from your property, immediately sorting recyclables and donatables from actual trash.",
+        title: "We Deliver to Your Site",
+        description: "Our team delivers the equipment directly to your job site or property on time. Every piece of equipment is inspected, cleaned, and ready to work the moment it arrives.",
         icon: ClipboardList
     },
     {
         id: 3,
-        title: "Broom-Clean Finish",
-        description: "Once the junk is loaded, we don't just drive away. We sweep the area completely clean, leaving your space spotless and ready for its next use.",
+        title: "Get the Job Done",
+        description: "Use the equipment for your project on your schedule. When you're finished, we handle the pickup. It's that simple — reliable rentals with zero hassle.",
         icon: CheckCircle
     }
 ];
@@ -77,11 +77,11 @@ const Process = () => {
                 <div className="text-center max-w-2xl mx-auto mb-16">
                     <SectionLabel text="OUR PROCESS" />
                     <h2 className="text-4xl md:text-5xl font-heading font-extrabold text-[#1E293B] mt-2 mb-4 leading-tight">
-                        Stress-Free From <br />
-                        Start to Finish
+                        Renting Made <br />
+                        Simple
                     </h2>
                     <p className="text-slate-600 font-sans text-lg">
-                        We've streamlined our cleanout process to save you time and eliminate the headaches of traditional junk removal.
+                        We've streamlined our rental process so you can focus on your project, not the logistics.
                     </p>
                 </div>
 
@@ -98,7 +98,7 @@ const Process = () => {
 
                                     {/* Left: Content */}
                                     <div className="md:w-1/2 md:pr-12 lg:pr-16 text-center md:text-left mb-8 md:mb-0">
-                                        <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#22C55E]/20 text-[#0F3D24] font-heading font-bold text-2xl mb-8 border-2 border-[#22C55E]/40">
+                                        <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#DC2626]/20 text-[#DC2626] font-heading font-bold text-2xl mb-8 border-2 border-[#DC2626]/40">
                                             {step.id}
                                         </div>
                                         <h3 className="text-3xl font-heading font-extrabold text-[#1E293B] mb-5 leading-tight">
@@ -116,8 +116,8 @@ const Process = () => {
                                             <div className="absolute inset-2 border border-slate-200 rounded-full"></div>
                                             <div className="absolute inset-8 border border-slate-200 rounded-full border-dashed"></div>
 
-                                            <div className="w-32 h-32 md:w-40 md:h-40 rounded-full bg-[#0F3D24] text-white flex items-center justify-center relative z-10 shadow-xl group-hover:scale-110 transition-transform duration-700 ease-in-out">
-                                                <Icon size={64} className="opacity-90 group-hover:text-[#22C55E] transition-colors" strokeWidth={1.5} />
+                                            <div className="w-32 h-32 md:w-40 md:h-40 rounded-full bg-[#0C0C0C] text-white flex items-center justify-center relative z-10 shadow-xl group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                                                <Icon size={64} className="opacity-90 group-hover:text-[#DC2626] transition-colors" strokeWidth={1.5} />
                                             </div>
                                         </div>
                                     </div>

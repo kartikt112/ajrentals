@@ -9,28 +9,28 @@ const reviewsData = [
         name: "Michael R.",
         date: "2 weeks ago",
         platform: "Google",
-        text: "Apex made clearing out my father's estate completely stress-free. They arrived on time, handled everything with respect, and left the house broom-clean just like they promised. Worth every penny."
+        text: "A&J Rent-All's made our weekend landscaping project completely stress-free. The equipment trailer was in perfect condition and hauling the excavator was a breeze. Worth every penny."
     },
     {
         id: 2,
         name: "Sarah T.",
         date: "1 month ago",
         platform: "Google",
-        text: "We had a tight deadline moving out of our retail space in Canton. The Apex team was incredibly fast and professional. They even sorted the e-waste for recycling. Highly recommended for commercial jobs!"
+        text: "We had a tight deadline on a commercial build in Canton. A&J provided a 40-yard dumpster exactly when we needed it and swapped it out fast. Highly recommended for commercial jobs!"
     },
     {
         id: 3,
         name: "David L.",
         date: "2 months ago",
         platform: "Facebook",
-        text: "I appreciated their transparent pricing. No hidden fees at the end, just an honest quote upfront. The crew was polite and worked non-stop until the garage was totally cleared out."
+        text: "I appreciated their transparent pricing. No hidden fees at the end, just an honest quote upfront. The utility trailer I rented was clean, well-maintained, and towed perfectly."
     },
     {
         id: 4,
         name: "Emily W.",
         date: "3 months ago",
         platform: "Google",
-        text: "Super fast response time! I called them for a post-construction cleanup and they were there the next morning. Very professional service and they took care of all the heavy lifting."
+        text: "Super fast response time! I called them for a last-minute skid steer rental and they had it ready the next morning. Very professional service and the equipment worked flawlessly."
     }
 ];
 
@@ -61,21 +61,21 @@ const Reviews = () => {
                             Real Reviews From <br className="hidden md:block" />Real Homeowners
                         </h2>
                         <p className="text-slate-600 font-sans text-lg">
-                            Don't just take our word for it — here's what Belleville residents are saying about our stress-free cleanouts.
+                            Don't just take our word for it — here's what Belleville residents are saying about our reliable rentals.
                         </p>
                     </div>
 
                     <div className="flex space-x-3 mt-6 md:mt-0">
                         <button
                             onClick={scrollPrev}
-                            className="w-12 h-12 rounded-full border border-slate-300 flex items-center justify-center text-slate-500 hover:text-[#0F3D24] hover:bg-[#22C55E]/10 hover:border-[#22C55E] transition-all"
+                            className="w-12 h-12 rounded-full border border-slate-300 flex items-center justify-center text-slate-500 hover:text-[#0F0F0F] hover:bg-[#DC2626]/10 hover:border-[#DC2626] transition-all"
                             aria-label="Previous reviews"
                         >
                             <ChevronLeft size={24} />
                         </button>
                         <button
                             onClick={scrollNext}
-                            className="w-12 h-12 rounded-full border border-slate-300 flex items-center justify-center text-slate-500 hover:text-[#0F3D24] hover:bg-[#22C55E]/10 hover:border-[#22C55E] transition-all"
+                            className="w-12 h-12 rounded-full border border-slate-300 flex items-center justify-center text-slate-500 hover:text-[#0F0F0F] hover:bg-[#DC2626]/10 hover:border-[#DC2626] transition-all"
                             aria-label="Next reviews"
                         >
                             <ChevronRight size={24} />
@@ -138,8 +138,8 @@ const Reviews = () => {
                     </div>
                     <div className="hidden md:block w-px h-6 bg-slate-300"></div>
                     <div className="flex items-center">
-                        <ShieldCheck size={24} className="text-[#22C55E] mr-2" />
-                        Fully Licensed & Insured
+                        <ShieldCheck size={24} className="text-[#DC2626] mr-2" />
+                        Maintained & Reliable
                     </div>
                 </div>
 

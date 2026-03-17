@@ -54,8 +54,8 @@ const AboutBrief = () => {
                     <div className="about-image-container relative">
                         <div className="aspect-[4/5] md:aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-white/5 relative">
                             <img
-                                src="/images/worker-carrying.jpg"
-                                alt="Professional junk removal worker carrying furniture"
+                                src="/images/about-worker.png"
+                                alt="Professional Equipment Rental Worker"
                                 className="about-image w-full h-full object-cover"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
@@ -71,33 +71,33 @@ const AboutBrief = () => {
                     {/* Text Column */}
                     <div className="about-text-container">
                         <div className="about-text">
-                            <SectionLabel text="ABOUT APEX CLEANOUTS" variant="dark" />
+                            <SectionLabel text="ABOUT A&J RENT-ALL'S" variant="light" />
                         </div>
 
                         <h2 className="about-text text-4xl md:text-5xl font-heading font-extrabold mb-6 leading-tight">
-                            Community Rooted.<br className="hidden md:block" />
-                            <span className="text-[#4ADE80]">Decades of Expertise.</span>
+                            Reliable Equipment.<br className="hidden md:block" />
+                            <span className="text-[#DC2626]">Ready for Your Job.</span>
                         </h2>
 
                         <div className="space-y-6 text-white/90 font-sans text-lg mb-10">
                             <p className="about-text">
-                                Apex Cleanout Solutions was built from a local professional network with years of collective experience in property management and debris removal. We understand the tight deadlines of real estate, the stress of estate clear-outs, and the strict demands of commercial properties.
+                                A&J Rent-All's is a local trailer and equipment rental company proudly serving Belleville, MI and the surrounding areas. Whether you are a homeowner tackling a DIY project or a commercial contractor, we provide the right tools when you need them.
                             </p>
                             <p className="about-text">
-                                Because we live and work in the Belleville area, we treat every property like our neighbor's. Our goal is never just to move junk—it's to return your space to its full potential, spotless and ready for whatever's next.
+                                We pride ourselves on offering clean, well-maintained utility, dump, and equipment trailers. With flexible rental terms, fair pricing, and expert advice, we're dedicated to helping keep your projects moving forward smoothly.
                             </p>
                         </div>
 
                         {/* Core Values List */}
                         <div className="about-text grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
                             {[
-                                "Property Management Vetted",
-                                "Eco-Conscious Recycling First",
-                                "Uniformed & Professional",
-                                "Fully Licensed & Insured"
+                                "Quality Maintained Fleet",
+                                "Flexible Rental Durations",
+                                "Fair & Transparent Pricing",
+                                "Expert Local Advice"
                             ].map((item, idx) => (
                                 <div key={idx} className="flex items-center space-x-3 text-white">
-                                    <CheckCircle2 size={20} className="text-[#4ADE80] flex-shrink-0" />
+                                    <CheckCircle2 size={20} className="text-[#DC2626] flex-shrink-0" />
                                     <span className="font-bold text-sm tracking-wide">{item}</span>
                                 </div>
                             ))}
@@ -106,33 +106,33 @@ const AboutBrief = () => {
                         {/* Stat Counters */}
                         <div className="about-text grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-white/10 mb-10">
                             <div>
-                                <div className="text-4xl font-heading font-bold text-[#4ADE80] mb-1">
-                                    <span className="stat-counter" data-target="15" data-suffix="+">0</span>
+                                <div className="text-4xl font-heading font-bold text-[#DC2626] mb-1">
+                                    <span className="stat-counter" data-target="7" data-suffix=" Days">0</span>
                                 </div>
-                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Years Exp.</div>
+                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Operations</div>
                             </div>
                             <div>
-                                <div className="text-4xl font-heading font-bold text-[#4ADE80] mb-1">
-                                    <span className="stat-counter" data-target="2500" data-suffix="+">0</span>
+                                <div className="text-4xl font-heading font-bold text-[#DC2626] mb-1">
+                                    <span className="stat-counter" data-target="5" data-suffix=" Sizes">0</span>
                                 </div>
-                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Projects</div>
+                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Dumpsters</div>
                             </div>
                             <div>
-                                <div className="text-4xl font-heading font-bold text-[#4ADE80] mb-1">
+                                <div className="text-4xl font-heading font-bold text-[#DC2626] mb-1">
                                     <span className="stat-counter" data-target="100" data-suffix="%">0</span>
                                 </div>
-                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Broom-Clean</div>
+                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Reliability</div>
                             </div>
                             <div>
-                                <div className="text-4xl font-heading font-bold text-[#4ADE80] mb-1">
-                                    <span className="stat-counter" data-target="70" data-suffix="%">0</span>
+                                <div className="text-4xl font-heading font-bold text-[#DC2626] mb-1">
+                                    <span className="stat-counter" data-target="24" data-suffix="/7">0</span>
                                 </div>
-                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Recycled</div>
+                                <div className="text-xs uppercase tracking-widest text-white/60 font-mono">Support</div>
                             </div>
                         </div>
 
                         <div className="about-text">
-                            <Link to="/about" className="inline-flex items-center font-bold text-white hover:text-[#4ADE80] transition-colors group text-lg tracking-wide border-b border-transparent hover:border-[#4ADE80] pb-1">
+                            <Link to="/about" className="inline-flex items-center font-bold text-white hover:text-[#DC2626] transition-colors group text-lg tracking-wide border-b border-transparent hover:border-[#DC2626] pb-1">
                                 Read Our Full Story
                                 <ArrowRight size={20} className="ml-2 group-hover:translate-x-1 transition-transform" />
                             </Link>

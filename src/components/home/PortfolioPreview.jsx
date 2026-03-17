@@ -6,39 +6,39 @@ import SectionLabel from '../shared/SectionLabel';
 const projects = [
     {
         id: 1,
-        img: "/images/worker-carrying.jpg",
-        type: "Estate Cleanout",
-        location: "Canton, MI"
+        img: "/images/yellow-truck.jpg",
+        type: "Heavy Equipment Delivery",
+        location: "Belleville, MI"
     },
     {
         id: 2,
         img: "/images/orange-dumpster.jpg",
-        type: "Commercial Office Clear-Out",
-        location: "Belleville, MI"
+        type: "Dump Trailer Rental",
+        location: "Canton, MI"
     },
     {
         id: 3,
-        img: "/images/man-trash.jpg",
-        type: "Residential Junk Removal",
-        location: "Westland, MI"
+        img: "/images/commercial-dumpster.png",
+        type: "40-Yard Commercial Dumpster",
+        location: "Ann Arbor, MI"
     },
     {
         id: 4,
-        img: "/images/yellow-truck.jpg",
-        type: "Garage Overhaul",
-        location: "Taylor, MI"
+        img: "/images/worker-carrying.jpg",
+        type: "Excavator Rental",
+        location: "Ypsilanti, MI"
     },
     {
         id: 5,
-        img: "/images/hero-bg.png",
-        type: "Appliance Recycling",
+        img: "/images/man-trash.jpg",
+        type: "Contractor Tool Supply",
         location: "Belleville, MI"
     },
     {
         id: 6,
-        img: "/images/hero-bg.jpg",
-        type: "Basement Debris Removal",
-        location: "Canton, MI"
+        img: "/images/about-worker.png",
+        type: "Roll-Off Dumpsters",
+        location: "Romulus, MI"
     }
 ];
 
@@ -69,15 +69,15 @@ const PortfolioPreview = () => {
                             <SectionLabel text="RECENT PROJECTS" variant="dark" />
                         </div>
                         <h2 className="text-4xl md:text-5xl font-heading font-extrabold mt-2 text-white">
-                            See the <span className="text-[#4ADE80]">Transformation</span>
+                            Our Equipment <span className="text-[#DC2626]">In Action</span>
                         </h2>
                     </div>
                     <div className="mt-8 md:mt-0">
                         <Link
                             to="/portfolio"
-                            className="inline-flex items-center text-[#4ADE80] font-bold tracking-wide uppercase group border-b px-1 py-1 border-[#4ADE80]/30 hover:border-[#4ADE80] transition-all"
+                            className="inline-flex items-center text-[#DC2626] font-bold tracking-wide uppercase group border-b px-1 py-1 border-[#DC2626]/30 hover:border-[#DC2626] transition-all"
                         >
-                            View Full Portfolio
+                            View Our Equipment
                             <svg className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
@@ -107,7 +107,7 @@ const PortfolioPreview = () => {
                             <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
 
                             <div className="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                                <div className="text-[#4ADE80] font-mono text-xs font-bold tracking-widest uppercase mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
+                                <div className="text-[#DC2626] font-mono text-xs font-bold tracking-widest uppercase mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
                                     {project.location}
                                 </div>
                                 <h3 className="text-2xl font-heading font-bold text-white leading-tight">

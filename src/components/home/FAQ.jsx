@@ -4,24 +4,24 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
     {
-        question: "Do you really guarantee a 'broom-clean' finish?",
-        answer: "Yes. Simply hauling items away isn't enough. Our crews carry brooms, dustpans, and basic cleaning supplies on every truck to ensure the space where your junk was sitting is swept clean before we leave."
+        question: "What types of trailers do you rent?",
+        answer: "We offer a variety of trailers including utility trailers, dump trailers, flatbed trailers, and equipment trailers. Whether you're hauling materials for a home project or transporting heavy machinery to a job site, we have the right trailer for you."
     },
     {
-        question: "What items do you NOT accept?",
-        answer: "While we take almost everything, we cannot legally transport hazardous materials including wet paint, chemicals, motor oil, asbestos, or medical waste. If you're unsure, just give us a call."
+        question: "What dumpster sizes are available?",
+        answer: "We stock 10, 15, 20, 30, and 40 Yard roll-off dumpsters. Our team can help you choose the right size based on your project scope — from a small garage cleanout to a full commercial demolition."
     },
     {
         question: "How does your pricing work?",
-        answer: "Our pricing is strictly volume-based—you only pay for the space your items take up in our trucks. We provide a firm, no-obligation quote on-site, which includes all labor, transportation, and disposal fees. No hidden costs."
+        answer: "Our pricing is straightforward and transparent. We provide a clear quote upfront based on the equipment, rental duration, and delivery needs. No hidden fees, no surprise charges — what we quote is what you pay."
     },
     {
-        question: "What do you do with the items you haul away?",
-        answer: "We are committed to eco-conscious disposal. We first sort items for donation to local charities, then separate materials (like electronics and metals) for recycling, minimizing what ultimately goes to the landfill."
+        question: "How long can I rent equipment for?",
+        answer: "We offer flexible rental durations — daily, weekly, or monthly. Whether you need a trailer for a weekend move or heavy equipment for a month-long construction project, we'll work with your timeline."
     },
     {
-        question: "How fast can you get here?",
-        answer: "We offer rapid response for emergency cleanouts. In many cases, we can accommodate same-day or next-day appointments depending on our routing and your location in the Belleville area."
+        question: "Do you deliver and pick up equipment?",
+        answer: "Yes! We handle delivery and pickup throughout Belleville, MI and surrounding areas. In many cases, we can accommodate same-day or next-day delivery depending on availability and your location."
     }
 ];
 
@@ -42,7 +42,7 @@ const FAQ = () => {
                         Frequently Asked Questions
                     </h2>
                     <p className="text-slate-600 font-sans text-lg">
-                        Have questions about our cleanout process, pricing, or accepted items? We've got answers.
+                        Have questions about our rental process, equipment, or pricing? We've got answers.
                     </p>
                 </div>
 
@@ -52,17 +52,17 @@ const FAQ = () => {
                         return (
                             <div
                                 key={index}
-                                className="mb-4 border border-slate-200 rounded-2xl overflow-hidden hover:border-[#22C55E]/50 transition-colors bg-slate-50 shadow-sm"
+                                className="mb-4 border border-slate-200 rounded-2xl overflow-hidden hover:border-[#DC2626]/50 transition-colors bg-slate-50 shadow-sm"
                             >
                                 <button
                                     className="w-full flex items-center justify-between p-6 text-left focus:outline-none"
                                     onClick={() => toggleFaq(index)}
                                     aria-expanded={isOpen}
                                 >
-                                    <span className={`font-heading font-bold text-lg md:text-xl pr-8 ${isOpen ? 'text-[#0F3D24]' : 'text-[#1E293B]'}`}>
+                                    <span className={`font-heading font-bold text-lg md:text-xl pr-8 ${isOpen ? 'text-[#DC2626]' : 'text-[#1E293B]'}`}>
                                         {faq.question}
                                     </span>
-                                    <div className={`w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ${isOpen ? 'bg-[#0F3D24] text-white rotate-180' : 'bg-[#22C55E]/20 text-[#0F3D24]'}`}>
+                                    <div className={`w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ${isOpen ? 'bg-[#DC2626] text-white rotate-180' : 'bg-[#DC2626]/20 text-[#DC2626]'}`}>
                                         <ChevronDown size={20} />
                                     </div>
                                 </button>
